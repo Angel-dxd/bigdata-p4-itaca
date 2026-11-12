@@ -1,6 +1,7 @@
 # Datos y credenciales
 data/raw/*
 !data/raw/calidad_aire_valencia_*.json
+!data/raw/_registro/
 data/*.csv
 data/*.json
 .env

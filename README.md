@@ -43,6 +43,9 @@ Campos que usamos de cada fuente:
 - **Aire:** `nombre` (estación), `no2`, `pm10`, `pm25` (µg/m³), `fecha_carg` (epoch en ms).
 - **Meteo municipal:** `nombre`, `temperatur`, `humedad_re`, `viento_vel`, `viento_dir`, `precipitac`, `fecha_carg`.
 - **AEMET:** se pide en dos pasos. La primera llamada, con la cabecera `api_key`, devuelve una URL en el campo `datos`, y esa URL tiene las observaciones. La clave está en `.env` y no se sube a Git.
+  Se usa la observación de la estación 8416 (Valencia), como indica el paso 5 del enunciado,
+  y no la predicción diaria del municipio 46250 que aparece en la tabla de fuentes: para
+  construir histórico interesa lo medido, no lo pronosticado.
 
 #### Diagrama de la ingesta
 
@@ -51,7 +54,7 @@ flowchart TB
     subgraph SRV["Servidor siempre encendido (cron)"]
         REC["recolector.py"] --> GEO["Geoportal: espiras, tramos,<br/>estado, aire, meteo"]
         REC --> AEM["AEMET 8416"]
-        REC --> PQ[("datos/&lt;fuente&gt;/fecha=.../*.parquet")]
+        REC --> PQ[("data/raw/&lt;ruta&gt;/fecha=.../*.parquet")]
         REC --> LOG[("_registro/ejecuciones.csv")]
     end
     PQ -- rsync --> RAW[("data/raw en el proyecto")]
@@ -81,7 +84,25 @@ flowchart TB
 - No todas las estaciones miden todos los contaminantes, así que hay nulos.
 - La ficha de espiras aparece en el portal como "temporalmente con errores de procesamiento".
 - La primera ejecución de AEMET falló con `'AEMET_API_KEY'` porque la clave no se había cargado del `.env`; quedó registrado en `ejecuciones.csv` y la siguiente ejecución ya funcionó.
-- Entre el 28/10 a las 18:30 UTC y el 29/10 a las 12:30 UTC no hay capturas: el equipo estuvo apagado y cron no se ejecutó. Por eso el recolector debe ir en un servidor siempre encendido.
+- **Huecos de recogida.** El recolector ha corrido en un portátil, no en un servidor siempre
+  encendido, y en macOS cron no se ejecuta mientras el equipo está apagado o en reposo.
+  Entre el 28/10 y el 12/11, `ejecuciones.csv` registra:
+
+  | Fuente | Frecuencia en cron | Capturas esperadas | Capturas reales |
+  |---|---|---|---|
+  | espiras, tramos, aire, meteo | cada hora | ~360 | 59 cada una |
+  | estado | cada 15 min | ~1.440 | 204 (2 fallidas) |
+  | aemet | cada 6 h | ~60 | 14 (1 fallida) |
+
+  - Ningún día tiene las 24 capturas horarias; el máximo es 8 (5/11).
+  - El 31/10 y el 12/11 no hay ninguna captura horaria (solo alguna de `estado`).
+  - Entre el 28/10 a las 18:30 UTC y el 29/10 a las 12:30 UTC el equipo estuvo apagado.
+
+  Esos huecos son definitivos: el Geoportal solo da la foto del momento. Es justo el
+  motivo por el que el enunciado pide ejecutar el recolector en un VPS o servidor del centro.
+- **Errores de red.** El 3/11 (19:45 UTC) y el 4/11 (16:45 UTC) la captura de `estado` falló
+  con `NameResolutionError` (sin DNS/conexión) tras agotar los 3 reintentos. Quedó registrado
+  en `ejecuciones.csv` y las demás fuentes no se vieron afectadas.
 - Cada llamada a AEMET devuelve 13 observaciones, no 24 como se esperaba.
 
 
