@@ -1,6 +1,6 @@
 services:
   nifi:
-    image: apache/nifi:1.28.1
+    image: apache/nifi:2.10.0
     container_name: bigdata-nifi
     ports:
       - "8443:8443"

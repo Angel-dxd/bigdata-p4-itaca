@@ -108,6 +108,8 @@ flowchart TB
 
 #### Comparativa Python vs NiFi
 
+Se usó NiFi 2.10.0 en lugar de la 1.28.1 del enunciado; la plantilla exportada (`nifi/espiras.json`) corresponde a esa versión.
+
 Se ha añadido un UpdateAttribute entre SplitJson y PutFile para dar a cada fichero un nombre con marca de tiempo; sin él, todos los trozos tendrían el mismo nombre.
 
 | Aspecto | Recolector Python | Flujo NiFi |
