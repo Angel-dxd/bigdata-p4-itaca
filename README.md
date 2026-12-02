@@ -121,3 +121,13 @@ Se ha añadido un UpdateAttribute entre SplitJson y PutFile para dar a cada fich
 | Recursos necesarios en el servidor | Mínimos: Python, `requests` y `pyarrow`; se ejecuta y termina | Altos: Java en Docker siempre encendido |
 
 
+
+### Bloque 3 — Data Lake
+
+#### Despliegue de MinIO
+
+El Data Lake ya está desplegado: un servicio MinIO (imagen `pgsty/minio`, compartido con el
+Proyecto 1 y levantado desde su `docker-compose.yml`) con el bucket `datalake` creado. En el
+apartado 7 se subirán aquí las capturas del recolector y el histórico de aire.
+
+![Consola de MinIO con el bucket datalake](docs/img/minio_datalake.png)
