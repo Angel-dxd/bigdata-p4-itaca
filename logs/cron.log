@@ -1,0 +1,1482 @@
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-28/estado_20261028T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-28/estado_20261028T181500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-28/espiras_20261028T181500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-28/tramos_20261028T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-28/aire_20261028T181503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-28/meteo_20261028T181503Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-28/estado_20261028T183000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T123058Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T151501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-29/espiras_20261029T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-29/tramos_20261029T151502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-29/aire_20261029T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-29/meteo_20261029T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T160000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T161500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-29/espiras_20261029T161500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-29/tramos_20261029T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-29/aire_20261029T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-29/meteo_20261029T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T164501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T171500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-29/espiras_20261029T171500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-29/tramos_20261029T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-29/aire_20261029T171501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-29/meteo_20261029T171501Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-10-29/aemet_20261029T172000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T181501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-29/espiras_20261029T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-29/tramos_20261029T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-29/aire_20261029T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-29/meteo_20261029T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-29/estado_20261029T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T123001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T124501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T130000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T131500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-30/espiras_20261030T131500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-30/tramos_20261030T131501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-30/aire_20261030T131501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-30/meteo_20261030T131502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T133001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T134501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T150510Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T151501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-30/espiras_20261030T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-30/tramos_20261030T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-30/aire_20261030T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-30/meteo_20261030T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T161546Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-10-30/espiras_20261030T161546Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-10-30/tramos_20261030T161547Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-10-30/aire_20261030T161547Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-10-30/meteo_20261030T161547Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T163000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-30/estado_20261030T164500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-31/estado_20261031T004516Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-31/estado_20261031T044501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-31/estado_20261031T083224Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-31/estado_20261031T120000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-31/estado_20261031T150508Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-10-31/estado_20261031T200301Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T110032Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T114754Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T164501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T170001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T171500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-01/espiras_20261101T171500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-01/tramos_20261101T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-01/aire_20261101T171501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-01/meteo_20261101T171501Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-01/aemet_20261101T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-01/estado_20261101T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T080505Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T100025Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T110045Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T130253Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-02/espiras_20261102T142131Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-02/tramos_20261102T142134Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-02/aire_20261102T142135Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T142131Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-02/meteo_20261102T142135Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T151501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-02/espiras_20261102T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-02/tramos_20261102T151502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-02/aire_20261102T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-02/meteo_20261102T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T154500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T160000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T161500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-02/espiras_20261102T161500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-02/tramos_20261102T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-02/aire_20261102T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-02/meteo_20261102T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T170000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T171501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-02/espiras_20261102T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-02/tramos_20261102T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-02/aire_20261102T171502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-02/meteo_20261102T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-02/aemet_20261102T172000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T181501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-02/espiras_20261102T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-02/tramos_20261102T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-02/aire_20261102T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-02/meteo_20261102T181503Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T184500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T190000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T191500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-02/espiras_20261102T191500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-02/tramos_20261102T191501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-02/aire_20261102T191501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-02/meteo_20261102T191501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-02/estado_20261102T193305Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T061601Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-03/espiras_20261103T061601Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-03/tramos_20261103T061601Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-03/aire_20261103T061601Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-03/meteo_20261103T061602Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T080026Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T103318Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T150000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T151500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-03/espiras_20261103T151500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-03/tramos_20261103T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-03/aire_20261103T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-03/meteo_20261103T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T153000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T161501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-03/espiras_20261103T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-03/tramos_20261103T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-03/aire_20261103T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-03/meteo_20261103T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T163000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T171501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-03/espiras_20261103T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-03/tramos_20261103T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-03/aire_20261103T171502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-03/meteo_20261103T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-03/aemet_20261103T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T180000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T181501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-03/espiras_20261103T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-03/tramos_20261103T181501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-03/aire_20261103T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-03/meteo_20261103T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T184500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T190001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T191500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-03/espiras_20261103T191500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-03/tramos_20261103T191501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-03/aire_20261103T191501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-03/meteo_20261103T191501Z.parquet
+ERROR:recolector:Fallo en estado
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/192/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 99, in recoger
+    registros, ruta = descargar_capa(FUENTES[nombre]["capa"]), FUENTES[nombre]["ruta"]
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 46, in descargar_capa
+    datos = get_con_reintentos(url, params).json()
+            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 29, in get_con_reintentos
+    r = requests.get(url, params=params, headers=headers, timeout=60)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/192/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T200203Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-03/estado_20261103T212317Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-03/espiras_20261103T212317Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-03/tramos_20261103T212317Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-03/aire_20261103T212317Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-03/meteo_20261103T212318Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T010123Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T014501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T100001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T130248Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T131602Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-04/espiras_20261104T131602Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-04/tramos_20261104T131602Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-04/aire_20261104T131603Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-04/meteo_20261104T131603Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T144655Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T150023Z.parquet
+ERROR:recolector:Fallo en estado
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/192/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 99, in recoger
+    registros, ruta = descargar_capa(FUENTES[nombre]["capa"]), FUENTES[nombre]["ruta"]
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 46, in descargar_capa
+    datos = get_con_reintentos(url, params).json()
+            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 29, in get_con_reintentos
+    r = requests.get(url, params=params, headers=headers, timeout=60)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/192/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T171500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-04/espiras_20261104T171500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-04/tramos_20261104T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-04/aire_20261104T171501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-04/meteo_20261104T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-04/aemet_20261104T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T173000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T180000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T181500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-04/espiras_20261104T181500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-04/tramos_20261104T181501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-04/aire_20261104T181501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-04/meteo_20261104T181501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T184501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T190001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T191501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-04/espiras_20261104T191501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-04/tramos_20261104T191501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-04/aire_20261104T191501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-04/meteo_20261104T191502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T200000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T204502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T210418Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-04/estado_20261104T211555Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-04/espiras_20261104T211555Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-04/tramos_20261104T211555Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-04/aire_20261104T211556Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-04/meteo_20261104T211556Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T093001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T101500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T101500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T101501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T101501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T101501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T103001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T104659Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T110000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T131954Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T131954Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T131955Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T131955Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T131955Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T140002Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T141500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T141500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T141501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T141501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T141501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T143001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T144500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T151501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T151502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T160000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T161941Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T161941Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T161941Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T161942Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T161942Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T170001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T171500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T171500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T171501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T171501Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-05/aemet_20261105T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T180231Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T181501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T184501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T190000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T191500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-05/espiras_20261105T191500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-05/tramos_20261105T191501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-05/aire_20261105T191501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-05/meteo_20261105T191501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-05/estado_20261105T234530Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-06/estado_20261106T071508Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-06/espiras_20261106T071508Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-06/tramos_20261106T071511Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-06/aire_20261106T071511Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-06/meteo_20261106T071512Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-06/estado_20261106T094500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-06/estado_20261106T121808Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-06/espiras_20261106T121808Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-06/tramos_20261106T121809Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-06/aire_20261106T121809Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-06/meteo_20261106T121809Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-06/estado_20261106T173732Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-06/estado_20261106T234715Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-07/estado_20261107T061507Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-07/espiras_20261107T061507Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-07/tramos_20261107T061508Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-07/aire_20261107T061508Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-07/meteo_20261107T061508Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-07/estado_20261107T071539Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-07/espiras_20261107T071539Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-07/tramos_20261107T071539Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-07/aire_20261107T071540Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-07/meteo_20261107T071540Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-07/estado_20261107T081633Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-07/espiras_20261107T081633Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-07/tramos_20261107T081634Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-07/aire_20261107T081634Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-07/meteo_20261107T081634Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-07/estado_20261107T103353Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-07/estado_20261107T111858Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-07/espiras_20261107T111858Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-07/tramos_20261107T111859Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-07/aire_20261107T111859Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-07/meteo_20261107T111859Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-07/aemet_20261107T112638Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-08/aemet_20261108T052227Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-08/estado_20261108T090130Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-08/estado_20261108T093053Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-08/estado_20261108T171501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-08/espiras_20261108T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-08/tramos_20261108T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-08/aire_20261108T171502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-08/meteo_20261108T171502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T040001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T111918Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-09/espiras_20261109T111918Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-09/tramos_20261109T111919Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-09/aire_20261109T111920Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-09/meteo_20261109T111921Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-09/aemet_20261109T112332Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T140001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T151501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-09/espiras_20261109T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-09/tramos_20261109T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-09/aire_20261109T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-09/meteo_20261109T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T160000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T161500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-09/espiras_20261109T161500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-09/tramos_20261109T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-09/aire_20261109T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-09/meteo_20261109T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T164500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T171501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-09/espiras_20261109T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-09/tramos_20261109T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-09/aire_20261109T171502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-09/meteo_20261109T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-09/aemet_20261109T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T173000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T181501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-09/espiras_20261109T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-09/tramos_20261109T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-09/aire_20261109T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-09/meteo_20261109T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T184500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T190000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T191500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-09/espiras_20261109T191500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-09/tramos_20261109T191501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-09/aire_20261109T191501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-09/meteo_20261109T191501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T221936Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-09/espiras_20261109T221936Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-09/tramos_20261109T221936Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-09/aire_20261109T221937Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-09/meteo_20261109T221937Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-09/estado_20261109T234500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T131928Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-10/espiras_20261110T131928Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-10/tramos_20261110T131930Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-10/aire_20261110T131930Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-10/meteo_20261110T131930Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T141507Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-10/espiras_20261110T141507Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-10/tramos_20261110T141507Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-10/aire_20261110T141508Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-10/meteo_20261110T141508Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T150000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T151500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-10/espiras_20261110T151500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-10/tramos_20261110T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-10/aire_20261110T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-10/meteo_20261110T151501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T154500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T160000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T161501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-10/espiras_20261110T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-10/tramos_20261110T161502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-10/aire_20261110T161502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-10/meteo_20261110T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T164500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T170200Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-10/espiras_20261110T171648Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T171648Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-10/tramos_20261110T171649Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-10/aire_20261110T171649Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-10/meteo_20261110T171649Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-10/aemet_20261110T172000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T181501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-10/espiras_20261110T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-10/tramos_20261110T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-10/aire_20261110T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-10/meteo_20261110T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T190118Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-10/estado_20261110T220028Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-11/estado_20261111T173002Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-11/estado_20261111T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-11/estado_20261111T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-11/estado_20261111T181501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-11/espiras_20261111T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-11/tramos_20261111T181501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-11/aire_20261111T181501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-11/meteo_20261111T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-11/estado_20261111T183000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-11/estado_20261111T184538Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-11/estado_20261111T233204Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T024705Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T153000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T161501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-12/espiras_20261112T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-12/tramos_20261112T161502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-12/aire_20261112T161502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-12/meteo_20261112T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T163000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T164757Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T171501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-12/espiras_20261112T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-12/tramos_20261112T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-12/aire_20261112T171502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-12/meteo_20261112T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-12/aemet_20261112T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T180623Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T182154Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-12/espiras_20261112T182154Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-12/tramos_20261112T182154Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-12/aire_20261112T182155Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-12/meteo_20261112T182155Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T212251Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-12/espiras_20261112T212251Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-12/tramos_20261112T212251Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-12/aire_20261112T212251Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-12/meteo_20261112T212252Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-12/estado_20261112T214506Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T003937Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T101501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T101501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T101501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T101502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T101502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T150000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T151500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T151500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T151501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T161500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T161500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T164501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T170001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T171501Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T171501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-13/aemet_20261113T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T173000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T191500Z.parquet
+INFO:recolector:espiras: 1211 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T191500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T191501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T191501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T191501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T193031Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T200002Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T201501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T201501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T201502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T201502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T201502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T203001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T204501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T211501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T211501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T211501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T211502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T211502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T213000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T214500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T220001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T224501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T230001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T231501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-13/espiras_20261113T231501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-13/tramos_20261113T231501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-13/aire_20261113T231502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-13/meteo_20261113T231502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-13/aemet_20261113T232001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T233000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-13/estado_20261113T234501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T000001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T001500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T001500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T001501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T001501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T001501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T003001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T004501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T010001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T013000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T014501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T020000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T021501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T021501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T021502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T021502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T021502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T024501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T030001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T031501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T031501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T031501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T031501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T031502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T033001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T040001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T041501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T041501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T041502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T041502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T041502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T043001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T044500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T050000Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-14/aemet_20261114T052001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T053001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T054501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T060001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T061500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T061500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T061501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T061501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T061501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T063001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T070001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T071500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T071500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T071501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T071501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T071501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T073001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T074501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T080000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T081501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T081501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T081502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T081502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T081502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T084500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T090001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T091501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T091501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T091501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T091501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T091501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T093001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T100001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T101501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T101501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T101501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T101501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T101502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T103000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T104501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T110001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T111501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T111501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T111501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T111501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T111502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-14/aemet_20261114T112001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T113000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-14/estado_20261114T162128Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-14/espiras_20261114T162128Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-14/tramos_20261114T162129Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-14/aire_20261114T162129Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-14/meteo_20261114T162144Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T091751Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-15/espiras_20261115T091751Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-15/tramos_20261115T091751Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-15/aire_20261115T091752Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-15/meteo_20261115T091752Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T141501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-15/espiras_20261115T141501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-15/tramos_20261115T141501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-15/aire_20261115T141502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-15/meteo_20261115T141502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T143000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T154628Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T163012Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-15/aemet_20261115T172815Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T181501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-15/espiras_20261115T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-15/tramos_20261115T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-15/aire_20261115T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-15/meteo_20261115T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T184501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T190001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T191501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-15/espiras_20261115T191501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-15/tramos_20261115T191501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-15/aire_20261115T191502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-15/meteo_20261115T191502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T193001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T194501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T200001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T203426Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T210001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T213001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T221610Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-15/espiras_20261115T221610Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-15/tramos_20261115T221611Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-15/aire_20261115T221611Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-15/meteo_20261115T221611Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T223406Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T224501Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-15/aemet_20261115T232001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T233001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-15/estado_20261115T234500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T000000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T001501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T001501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T001502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T001502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T001502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T003000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T004500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T010000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T011501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T011501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T011502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T011502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T011502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T014500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T020001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T021500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T021500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T021501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T021501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T021501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T023001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T024500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T031501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T031501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T031502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T031502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T031502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T033000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T034501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T040001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T043001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T044500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T050000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T051501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T051501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T051502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T051502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T051502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-16/aemet_20261116T052000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T054501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T060000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T061501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T061501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T061502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T061502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T061502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T063000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T064508Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T070001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T071501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T071501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T071501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T071502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T071502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T073000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T074500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T080001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T083001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T084501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T090000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T091501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T091501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T091502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T091502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T091502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T150234Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T151501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T151502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T151503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T151503Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T160000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T161500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T161500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T171501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T171501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-16/aemet_20261116T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T181524Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T181524Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T181525Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T181526Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T181527Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T184501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T190001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T191501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T191501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T191502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T191502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T191502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T213128Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T214501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T220001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T221501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T221501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T221502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T221502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T221502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T223001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T224501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T230001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-16/estado_20261116T231640Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-16/espiras_20261116T231640Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-16/tramos_20261116T231640Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-16/aire_20261116T231641Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-16/meteo_20261116T231641Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T120023Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T123236Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T131501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-17/espiras_20261117T131501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-17/tramos_20261117T131502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-17/aire_20261117T131502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-17/meteo_20261117T131502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T133001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T134501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T140000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T141501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-17/espiras_20261117T141501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-17/tramos_20261117T142221Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-17/aire_20261117T142221Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-17/meteo_20261117T142221Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T151500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-17/espiras_20261117T151500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-17/tramos_20261117T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-17/aire_20261117T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-17/meteo_20261117T151501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T161818Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-17/espiras_20261117T161818Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-17/tramos_20261117T161819Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-17/aire_20261117T161820Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-17/meteo_20261117T161820Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-17/estado_20261117T163351Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T034505Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T102225Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-18/espiras_20261118T102225Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-18/tramos_20261118T102225Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-18/aire_20261118T102225Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-18/meteo_20261118T102225Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T143258Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T151500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-18/espiras_20261118T151500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-18/tramos_20261118T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-18/aire_20261118T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-18/meteo_20261118T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T161501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-18/espiras_20261118T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-18/tramos_20261118T161502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-18/aire_20261118T161502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-18/meteo_20261118T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T171501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-18/espiras_20261118T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-18/tramos_20261118T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-18/aire_20261118T171502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-18/meteo_20261118T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-18/aemet_20261118T172123Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T180000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T181501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-18/espiras_20261118T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-18/tramos_20261118T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-18/aire_20261118T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-18/meteo_20261118T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T183000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T184500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T190000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T191501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-18/espiras_20261118T191501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-18/tramos_20261118T191502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-18/aire_20261118T191502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-18/meteo_20261118T191502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-18/estado_20261118T215518Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T031526Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-19/espiras_20261119T031526Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-19/tramos_20261119T031526Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-19/aire_20261119T033603Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-19/meteo_20261119T033603Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T151501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-19/espiras_20261119T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-19/tramos_20261119T151502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-19/aire_20261119T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-19/meteo_20261119T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T153000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T160344Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T161501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-19/espiras_20261119T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-19/tramos_20261119T161502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-19/aire_20261119T161502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-19/meteo_20261119T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T171501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-19/espiras_20261119T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-19/tramos_20261119T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-19/aire_20261119T171503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-19/meteo_20261119T171503Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-19/aemet_20261119T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T180001Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-19/espiras_20261119T181501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-19/tramos_20261119T181504Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-19/aire_20261119T181504Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-19/meteo_20261119T181504Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-19/estado_20261119T185116Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-20/estado_20261120T001736Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-20/espiras_20261120T001736Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-20/tramos_20261120T001737Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-20/aire_20261120T001737Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-20/meteo_20261120T001737Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-20/estado_20261120T231737Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-20/espiras_20261120T231737Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-20/tramos_20261120T231738Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-20/aire_20261120T231738Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-20/meteo_20261120T231738Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-21/estado_20261121T051611Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-21/espiras_20261121T051611Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-21/tramos_20261121T051611Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-21/aire_20261121T051612Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-21/meteo_20261121T051612Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-21/estado_20261121T071714Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-21/espiras_20261121T071714Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-21/tramos_20261121T071715Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-21/aire_20261121T071715Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-21/meteo_20261121T071715Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T150005Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T151501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-24/espiras_20261124T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-24/tramos_20261124T151502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-24/aire_20261124T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-24/meteo_20261124T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T161501Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-24/espiras_20261124T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-24/tramos_20261124T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-24/aire_20261124T161502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-24/meteo_20261124T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T171500Z.parquet
+INFO:recolector:espiras: 1209 filas -> data/raw/trafico/espiras/fecha=2026-11-24/espiras_20261124T171500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-24/tramos_20261124T171501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-24/aire_20261124T171501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-24/meteo_20261124T171501Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-24/aemet_20261124T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T173000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T180000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T213439Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T220048Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T221958Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-24/espiras_20261124T221958Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-24/tramos_20261124T221958Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-24/aire_20261124T221959Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-24/meteo_20261124T221959Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-24/estado_20261124T223001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T094505Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T120001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T123421Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T124959Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T151501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-25/espiras_20261125T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-25/tramos_20261125T151502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-25/aire_20261125T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-25/meteo_20261125T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T161501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-25/espiras_20261125T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-25/tramos_20261125T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-25/aire_20261125T161502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-25/meteo_20261125T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T163000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T165457Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T170059Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T171503Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-25/espiras_20261125T171503Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-25/tramos_20261125T171506Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-25/aire_20261125T171506Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-25/meteo_20261125T171507Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-25/aemet_20261125T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T180001Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-25/espiras_20261125T181501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-25/tramos_20261125T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-25/aire_20261125T181503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-25/meteo_20261125T181504Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T184500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T190000Z.parquet
+ERROR:recolector:Fallo en espiras
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/208/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 99, in recoger
+    registros, ruta = descargar_capa(FUENTES[nombre]["capa"]), FUENTES[nombre]["ruta"]
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 46, in descargar_capa
+    datos = get_con_reintentos(url, params).json()
+            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 29, in get_con_reintentos
+    r = requests.get(url, params=params, headers=headers, timeout=60)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/208/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+ERROR:recolector:Fallo en estado
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/192/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 99, in recoger
+    registros, ruta = descargar_capa(FUENTES[nombre]["capa"]), FUENTES[nombre]["ruta"]
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 46, in descargar_capa
+    datos = get_con_reintentos(url, params).json()
+            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/recolector/recolector.py", line 29, in get_con_reintentos
+    r = requests.get(url, params=params, headers=headers, timeout=60)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/angelxavier/Base de datos BDATA/bigdata-p4-itaca/.venv/lib/python3.14/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='geoportal.valencia.es', port=443): Max retries exceeded with url: /server/rest/services/OPENDATA/Trafico/MapServer/192/query?where=1%3D1&outFields=%2A&f=json&resultOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='geoportal.valencia.es', port=443): Failed to resolve 'geoportal.valencia.es' ([Errno 8] nodename nor servname provided, or not known)"))
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-25/tramos_20261125T193637Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-25/aire_20261125T194749Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-25/meteo_20261125T194750Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-25/estado_20261125T231749Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-25/espiras_20261125T231749Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-25/tramos_20261125T231749Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-25/aire_20261125T231750Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-25/meteo_20261125T231750Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T151501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-26/espiras_20261126T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-26/tramos_20261126T151503Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-26/aire_20261126T151503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-26/meteo_20261126T151504Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T153000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T161500Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-26/espiras_20261126T161500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-26/tramos_20261126T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-26/aire_20261126T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-26/meteo_20261126T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T231542Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-26/espiras_20261126T231542Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-26/tramos_20261126T231542Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-26/aire_20261126T231542Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-26/meteo_20261126T231543Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T233331Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-26/estado_20261126T234523Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-27/estado_20261127T014500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-27/estado_20261127T023308Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-27/estado_20261127T093001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-27/estado_20261127T183723Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-28/estado_20261128T093001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-28/estado_20261128T094702Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-28/estado_20261128T150053Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-28/estado_20261128T154921Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-28/estado_20261128T160030Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-28/estado_20261128T163448Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-28/estado_20261128T234539Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-29/estado_20261129T053001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-29/estado_20261129T163654Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-29/estado_20261129T164519Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T151501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-30/espiras_20261130T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-30/tramos_20261130T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-30/aire_20261130T151502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-30/meteo_20261130T151502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T161501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-30/espiras_20261130T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-30/tramos_20261130T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-30/aire_20261130T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-30/meteo_20261130T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T163000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T164504Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T171501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-30/espiras_20261130T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-30/tramos_20261130T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-30/aire_20261130T171503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-30/meteo_20261130T171503Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-11-30/aemet_20261130T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T180000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T181500Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-30/espiras_20261130T181500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-30/tramos_20261130T181501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-30/aire_20261130T181501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-30/meteo_20261130T181501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T184501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-11-30/estado_20261130T221538Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-11-30/espiras_20261130T221538Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-11-30/tramos_20261130T223322Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-11-30/aire_20261130T223323Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-11-30/meteo_20261130T223323Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T135417Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T151500Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-01/espiras_20261201T151500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-01/tramos_20261201T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-01/aire_20261201T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-01/meteo_20261201T151501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T153724Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T161501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-01/espiras_20261201T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-01/tramos_20261201T161502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-01/aire_20261201T161502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-01/meteo_20261201T161502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T171501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-01/espiras_20261201T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-01/tramos_20261201T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-01/aire_20261201T171503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-01/meteo_20261201T171503Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-12-01/aemet_20261201T172001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T174500Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T180000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T181501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-01/espiras_20261201T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-01/tramos_20261201T181502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-01/aire_20261201T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-01/meteo_20261201T181503Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T183000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-01/estado_20261201T234554Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T064700Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T124806Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T143000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T150200Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T151501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-02/espiras_20261202T151501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-02/tramos_20261202T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-02/aire_20261202T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-02/meteo_20261202T151501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T160000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T161500Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-02/espiras_20261202T161500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-02/tramos_20261202T161501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-02/aire_20261202T161501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-02/meteo_20261202T161501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T164501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T171501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-02/espiras_20261202T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-02/tramos_20261202T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-02/aire_20261202T171502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-02/meteo_20261202T171502Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-12-02/aemet_20261202T172000Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T173001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T174501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T180001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T181501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-02/espiras_20261202T181501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-02/tramos_20261202T181501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-02/aire_20261202T181502Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-02/meteo_20261202T181502Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T183001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T184501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T190001Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-02/espiras_20261202T192144Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T192144Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-02/tramos_20261202T195206Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-02/aire_20261202T195206Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-02/meteo_20261202T195207Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T230048Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-12-02/aemet_20261202T232025Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-02/estado_20261202T233053Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T100415Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T124802Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T150001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T151500Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-03/espiras_20261203T151500Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-03/tramos_20261203T151501Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-03/aire_20261203T151501Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-03/meteo_20261203T151501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T153001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T154501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T160001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T161501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-03/espiras_20261203T161501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-03/tramos_20261203T161503Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-03/aire_20261203T161504Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-03/meteo_20261203T161504Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T163001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T164501Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T170001Z.parquet
+INFO:recolector:estado: 462 filas -> data/raw/trafico/estado/fecha=2026-12-03/estado_20261203T171501Z.parquet
+INFO:recolector:espiras: 1208 filas -> data/raw/trafico/espiras/fecha=2026-12-03/espiras_20261203T171501Z.parquet
+INFO:recolector:tramos: 394 filas -> data/raw/trafico/tramos/fecha=2026-12-03/tramos_20261203T171502Z.parquet
+INFO:recolector:aire: 11 filas -> data/raw/calidad_aire/estaciones/fecha=2026-12-03/aire_20261203T171503Z.parquet
+INFO:recolector:meteo: 5 filas -> data/raw/meteo/municipal/fecha=2026-12-03/meteo_20261203T171503Z.parquet
+INFO:recolector:aemet: 12 filas -> data/raw/meteo/aemet/fecha=2026-12-03/aemet_20261203T172001Z.parquet

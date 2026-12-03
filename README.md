@@ -128,6 +128,121 @@ Se ha añadido un UpdateAttribute entre SplitJson y PutFile para dar a cada fich
 
 El Data Lake ya está desplegado: un servicio MinIO (imagen `pgsty/minio`, compartido con el
 Proyecto 1 y levantado desde su `docker-compose.yml`) con el bucket `datalake` creado. En el
-apartado 7 se subirán aquí las capturas del recolector y el histórico de aire.
+apartado 7 se han subido aquí las capturas del recolector y el histórico de aire.
 
 ![Consola de MinIO con el bucket datalake](docs/img/minio_datalake.png)
+
+#### P7 — Data Lake del Proyecto 4
+
+**Zona raw.** `datalake/subir_raw.py` copia `data/raw/` en `raw/urbano/` del bucket `datalake`
+respetando exactamente la estructura del recolector. Los datos ya llegan en Parquet y
+particionados por fecha, así que raw es una copia fiel:
+
+- **Incremental:** si un fichero ya existe en MinIO se omite; raw nunca se sobrescribe ni se
+  borra. La primera ejecución subió 1.170 ficheros; la segunda, solo 1.
+- **Excepción, `_registro/ejecuciones.csv`:** es el único fichero que crece en cada ejecución,
+  así que se sustituye siempre por la versión nueva. Como solo se le añaden líneas, la nueva
+  contiene a la anterior y no se pierde nada.
+- **Qué se sube:** `trafico/`, `calidad_aire/` (capturas e histórico 2016–2022), `meteo/` y
+  `_registro/`. Se dejan fuera `nifi/` (ampliación del Bloque 1) y dos JSON sueltos de la
+  primera práctica, que no son del recolector.
+
+**Automatización.** `datalake/actualizar_raw.sh` hace el `rsync` desde el servidor del
+recolector (variable `RECOLECTOR_ORIGEN`) y después lanza `subir_raw.py`. El rsync va sin
+`--delete`, para que raw solo se amplíe. En este proyecto el recolector corre en la misma
+máquina, así que sin `RECOLECTOR_ORIGEN` se omite el rsync y se sube directamente.
+En el Bloque 7 será la primera tarea del DAG de Airflow.
+
+**Árbol de zonas y particiones**
+
+```
+datalake/
+├─ raw/
+│  ├─ itaca/<tabla>/anyo=AAAA-AA/        ← Proyecto 1
+│  └─ urbano/                            ← Proyecto 4
+│     ├─ _registro/ejecuciones.csv
+│     ├─ trafico/{espiras,tramos,estado}/fecha=AAAA-MM-DD/<fuente>_AAAAMMDDTHHMMSSZ.parquet
+│     ├─ calidad_aire/estaciones/fecha=AAAA-MM-DD/
+│     ├─ calidad_aire/historico/origen={2016_2021,2021_2022}/datos.parquet
+│     └─ meteo/{aemet,municipal}/fecha=AAAA-MM-DD/
+└─ trusted/
+   └─ itaca/<tabla>/anyo=AAAA-AA/        ← Proyecto 1 (Parquet)
+```
+
+![mc tree del Data Lake](docs/img/mc_tree.png)
+![Particiones por fecha de espiras](docs/img/mc_tree_fechas.png)
+
+**Clave de particionado: `fecha` (no `anyo`).** Los datos de P4 llegan de forma continua,
+varias capturas al día, y las consultas del Bloque 4 serán por día u hora (cruzar tráfico,
+aire y meteo). Con `fecha=`, cada día crea una partición nueva sin tocar las anteriores y
+Spark lee solo los días que necesita. Con `anyo=` todo un año de capturas acabaría en una
+sola carpeta. En P1, en cambio, los datos se generan por curso académico y se consultan por
+curso, de ahí `anyo=`. El histórico de aire se separa por `origen=` porque es una carga única
+de dos recursos con formatos de fecha distintos; repartirlo por fecha exigiría limpiar antes
+las fechas, que es trabajo del Bloque 4.
+
+**Zona trusted.** No se genera en esta práctica: en P4 raw ya es Parquet, y lo que falta es
+limpieza real (fechas con día y mes intercambiados, duplicados, valores imposibles), que hará
+Spark en el Bloque 4.
+
+**Huecos de la recogida.** `datalake/medir_huecos.py` lee `raw/urbano/_registro/ejecuciones.csv`
+con pandas y cuenta las capturas correctas por fuente y día frente a las esperadas (24/día
+para espiras, tramos, aire y meteo; 96 para estado; 4 para AEMET). Del 28/10 al 3/12 (37 días):
+
+| Fuente | Correctas | Esperadas | % |
+|---|---|---|---|
+| espiras | 149 | 888 | 16,8 |
+| tramos | 150 | 888 | 16,9 |
+| aire | 150 | 888 | 16,9 |
+| meteo | 150 | 888 | 16,9 |
+| estado | 538 | 3.552 | 15,1 |
+| aemet | 30 | 148 | 20,3 |
+
+Ningún día está completo, porque el recolector corre en un portátil que se apaga o entra en
+reposo (ver Incidencias del Bloque 1). Hay 6 días sin ninguna captura horaria: 31/10, 22/11,
+23/11, 27/11, 28/11 y 29/11. El 28/10 y el 3/12 son parciales por ser el primer día y el día
+de la medida. Estos huecos no se pueden recuperar y el Bloque 4 tendrá que tratarlos.
+
+<details><summary>Capturas correctas por día</summary>
+
+| Día | espiras (/24) | tramos (/24) | aire (/24) | meteo (/24) | estado (/96) | aemet (/4) |
+|---|---|---|---|---|---|---|
+| 2026-10-28 | 3 | 3 | 3 | 3 | 5 | 1 |
+| 2026-10-29 | 5 | 5 | 5 | 5 | 16 | 2 |
+| 2026-10-30 | 3 | 3 | 3 | 3 | 14 | 0 |
+| 2026-10-31 | 0 | 0 | 0 | 0 | 6 | 0 |
+| 2026-11-01 | 1 | 1 | 1 | 1 | 8 | 1 |
+| 2026-11-02 | 6 | 6 | 6 | 6 | 22 | 1 |
+| 2026-11-03 | 7 | 7 | 7 | 7 | 21 | 1 |
+| 2026-11-04 | 5 | 5 | 5 | 5 | 20 | 1 |
+| 2026-11-05 | 8 | 8 | 8 | 8 | 26 | 1 |
+| 2026-11-06 | 2 | 2 | 2 | 2 | 5 | 0 |
+| 2026-11-07 | 4 | 4 | 4 | 4 | 5 | 1 |
+| 2026-11-08 | 1 | 1 | 1 | 1 | 3 | 1 |
+| 2026-11-09 | 7 | 7 | 7 | 7 | 22 | 2 |
+| 2026-11-10 | 6 | 6 | 6 | 6 | 19 | 1 |
+| 2026-11-11 | 1 | 1 | 1 | 1 | 7 | 0 |
+| 2026-11-12 | 4 | 4 | 4 | 4 | 15 | 1 |
+| 2026-11-13 | 8 | 8 | 8 | 8 | 28 | 2 |
+| 2026-11-14 | 11 | 11 | 11 | 11 | 41 | 2 |
+| 2026-11-15 | 5 | 5 | 5 | 5 | 24 | 2 |
+| 2026-11-16 | 15 | 15 | 15 | 15 | 57 | 2 |
+| 2026-11-17 | 4 | 4 | 4 | 4 | 14 | 0 |
+| 2026-11-18 | 6 | 6 | 6 | 6 | 20 | 1 |
+| 2026-11-19 | 5 | 5 | 5 | 5 | 14 | 1 |
+| 2026-11-20 | 2 | 2 | 2 | 2 | 2 | 0 |
+| 2026-11-21 | 2 | 2 | 2 | 2 | 2 | 0 |
+| 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11-24 | 4 | 4 | 4 | 4 | 15 | 1 |
+| 2026-11-25 | 5 | 6 | 6 | 6 | 21 | 1 |
+| 2026-11-26 | 3 | 3 | 3 | 3 | 10 | 0 |
+| 2026-11-27 | 0 | 0 | 0 | 0 | 4 | 0 |
+| 2026-11-28 | 0 | 0 | 0 | 0 | 7 | 0 |
+| 2026-11-29 | 0 | 0 | 0 | 0 | 3 | 0 |
+| 2026-11-30 | 5 | 5 | 5 | 5 | 16 | 1 |
+| 2026-12-01 | 4 | 4 | 4 | 4 | 15 | 1 |
+| 2026-12-02 | 5 | 5 | 5 | 5 | 22 | 2 |
+| 2026-12-03 | 2 | 2 | 2 | 2 | 9 | 0 |
+
+</details>
