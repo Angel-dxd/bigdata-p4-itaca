@@ -169,8 +169,8 @@ datalake/
    └─ itaca/<tabla>/anyo=AAAA-AA/        ← Proyecto 1 (Parquet)
 ```
 
-![mc tree del Data Lake](docs/img/mc_tree.png)
-![Particiones por fecha de espiras](docs/img/mc_tree_fechas.png)
+La captura de `mc tree` con la estructura completa del Data Lake está en el README del
+Proyecto 1, que comparte el bucket `datalake`.
 
 **Clave de particionado: `fecha` (no `anyo`).** Los datos de P4 llegan de forma continua,
 varias capturas al día, y las consultas del Bloque 4 serán por día u hora (cruzar tráfico,
